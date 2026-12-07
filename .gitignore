@@ -1,0 +1,58 @@
+# Python Bytecode and Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Local Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+
+# Distribution & Build Artifacts
+dist/
+build/
+*.egg-info/
+.eggs/
+*.egg
+
+# Testing & Pytest Cache
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+.hypothesis/
+
+# IDE Specific Configurations
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Local Backups, Runtime Traces, Checkpoints & Temporary Acceptance Workspaces
+.backups/
+.yok_ai/
+traces/
+acceptance_workspace*/
+autonomous_test_project/
+greeting_app/
+stark/
+task_manager/
+hello_project
+
+
